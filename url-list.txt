@@ -1,3 +1,4 @@
+qnb-kart-basvurulari.vercel.app
 212.35.177.194
 179.43.152.197
 124.100.40.111
